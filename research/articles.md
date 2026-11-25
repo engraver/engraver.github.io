@@ -6,6 +6,9 @@ title: Research manuscripts
 List of publications in refereed journals. Parentheses indicate the (equal contribution). # = (co-)corresponding author.
 
 **2026**
+1. **Oleksandr V. Pylypovskyi**#, Denys Makarov and Carmine Ortix<br>
+_Curvilinear low-dimensional magnetoelectrics via non-codirectional spin ordering,_<br>
+Journal of Magnetism and Magnetic Materials, 657, 174550 (2026) DOI:[10.1016/j.jmmm.2026.174550](https://doi.org/10.1016/j.jmmm.2026.174550)
 1. Denys Makarov, **Oleksandr V. Pylypovskyi**, Rui Xu and Carmine Ortix<br>
 _Shape, strain and spin texture as a modern triad for magnetic materials,_<br>
 Nature Nanotechnology, 21, 1068 (2026) DOI:[10.1038/s41565-026-02232-y](https://doi.org/10.1038/s41565-026-02232-y) 
