@@ -7,6 +7,8 @@ title: Books and book chapters
 
 My main research area with the focus on curvilinear magnets and symmetry-driven phenomena
 
+1. Vagson L. Carvalho-Santos, Luke A. Turnbull, Naëmi Leo and **Oleksandr V. Pylypovskyi**<br>
+_Curvilinear nanomagnets of non-trivial geometric topology_, [arXiv:2611.32306](https://arxiv.org/abs/2611.32306) (2026)
 1. **Oleksandr V. Pylypovskyi**, Denys Makarov and Carmine Ortix.<br>
 _Curvilinear magnetoelectrics with magnetic wires_, In: Magnetic Nano- and Microwires (Elsevier), 2026. DOI: [10.1016/b978-0-443-36534-8.00002-6](https://doi.org/10.1016/b978-0-443-36534-8.00002-6)
 1. Denys Makarov, **Oleksandr V. Pylypovskyi**.<br>
