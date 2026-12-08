@@ -4,6 +4,7 @@ title: Invited talks
 ---
 
 1. Oleksandr V. Pylypovskyi, Paulina J. Prusik, Carmine Ortix, Denis D. Sheka and Denys Makarov. _Curvilinear Antiferromagnetism: from magnetic states to magnetoelectric multipoles_, [NANO 2026](https://www.nano2026.com/), September 7-11, 2026, Genova, Italy, P. 39
+1. Oleksandr V. Pylypovskyi. _Local and non-local phenomena in curvilinear and 3D magnets_, invitation of Dr. Ranajit Sai and Dr. Proloy Das (Tyndall National Institute), 17 July 2026, Cork, Ireland
 1. Oleksandr V. Pylypovskyi. _Local and non-local phenomena in curvilinear and 3D magnets_, [META 2026](https://metaconferences.org/META26/files/meta26_proceedings.pdf), July 14-17, 2026, Dublin, Ireland, P. 568
 1. Oleksandr V. Pylypovskyi. _Curvilinear magnetic meso- and nanoarchitectures_, Seminar in group of Prof. Sopie Weber (Chalmers University), May 18, 2026, Göteborg, Sweden
 1. Oleksandr V. Pylypovskyi. _Topological And Geometric Effects In Magnetic Nanowires_, [META 2025](https://metaconferences.org/META25/files/meta25_proceedings.pdf), July 22-25, 2025, Torremolinos, Spain, P. 729
